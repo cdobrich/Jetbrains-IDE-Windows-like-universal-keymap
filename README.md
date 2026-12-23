@@ -6,7 +6,7 @@ Create your own project repository for this project. You can keep watch upstream
 
 ## TL;DR
 
-`Learn once, use everywhere.` This is a universe keymap for the various JetBrains IDEs, specifically PyCharm and WebStorm. This keymap is derived from Windows-OS convention keys, but should work on MacOS and Linux universally.
+`Learn once, use everywhere.` This is a universe keymap for the various JetBrains IDEs, specifically PyCharm, WebStorm, and Android Studio. This keymap is derived from Windows-OS convention keys, but should work on MacOS and Linux universally.
 
 Take the file [Jetbrains-IDE-Windows-like-universal-keymap.xml](https://github.com/cdobrich/Jetbrains-IDE-Windows-like-universal-keymap/blob/master/Jetbrains-IDE-Windows-like-universal-keymap.xml) and place it inside "~/Library/Application Support/JetBrains/\<IDE-NAME>/keymaps".
 
@@ -48,7 +48,7 @@ You have made your own custom Jetbrains IDE keymap file. Grab it from your own r
 
 # Installation
 
-Install Locations:
+Install Locations (JetBrains):
 
 	MacOS:
 
@@ -64,7 +64,7 @@ Install Locations:
 
 		Syntax: ~/.var/app/com.jetbrains.PyCharm-Community/config/JetBrains/<product><version>/keymaps/
 		Example: ~/.var/app/com.jetbrains.PyCharm-Community/.config/JetBrains/IntelliJIdea2021.3/keymaps
-
+		
 To install:
 
 	1. Close the Jetbrains application.
@@ -72,6 +72,12 @@ To install:
 	3. Start the Jetbrain application.
 	4. Select the Keymap.
 
+Install Locations (Android Studio):
+
+	Linux (non-flatpak):
+
+		Syntax: ~/.config/Google/<product><version>/keymaps
+		Example: ~/.config/Google/AndroidStudio2026.2.3/keymaps
 
 # Keyboard Shortcut List Modifications from Mainline
 
